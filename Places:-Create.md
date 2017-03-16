@@ -10,7 +10,7 @@ POST /publicapi/places
 POST https://place.guru/publicapi/places?key=YOUR_API_KEY
 ```
 
-```jsonp
+```
 {
   "name": "My first API Place",
   "geolat": "60.543232",
@@ -94,7 +94,7 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
 
 #### JSON Response
 Note the `url` field, this is the identifier of a place. 
-```json
+```
 {
   "url": "xljh6of-nuntyhp-n3mde0p",
   "name": "My first API Place",
