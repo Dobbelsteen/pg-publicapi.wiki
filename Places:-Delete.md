@@ -3,7 +3,7 @@ DELETE /publicapi/places/{url}
 ```
 
 #### URL parameters
-- `url` The identifying url of a place
+- `url` The identifying url of a Place
 
 ## Example
 
