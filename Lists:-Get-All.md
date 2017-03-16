@@ -99,7 +99,7 @@ GET https://place.guru/publicapi/lists?key=YOUR_API_KEY
         "custom_url": null
     },
     {
-        "url": "snpxdnn-9wycamd-togvroq",
+        "url": "q1pwd1r-bj9uuqf-l8uzppb",
         "name": "Some other list",
         "description": "My List description goes here.",
         "published": true,
