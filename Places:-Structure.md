@@ -1,5 +1,5 @@
 This is the complete structure for a Place, excluding images.  
-Only 3 fields are required (name, geolat, geolng), and these are only required when creating a new Place.
+Only 3 fields are required (`name`, `geolat`, `geolng`), and these are only required when creating a new Place.
 
 - `name` (required)
   - **Valid values:** Text string of maximum 45 characters
@@ -10,7 +10,7 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
-  - **Description:** Whether the place shows up in explore or not
+  - **Description:** Whether the Place shows up in explore or not
   - **Valid values:** `true` or `false`
   - **Default:** `false`
 - `comments_enabled` (optional)
@@ -18,7 +18,7 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `mails_enabled` (optional)
-  - **Description:** Enable e-mail updates when there is activity in the place (new comments)
+  - **Description:** Enable e-mail updates when there is activity in the Place (new comments)
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `address` (optional)
@@ -171,12 +171,6 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
     ]
     ```
 - `custom_url` (optional)
-  - **Valid values:** Custom url object with a `url`
-    - **Example:**
-    ```
-    {
-      "url": "my_custom_url"
-    }
-    ```
+  - **Valid values:** String of 2-45 characters long, no spaces, only letters, numbers, _ and -
 - `custom_marker` (optional)
   - **Valid values:** Id of the custom marker you want to add
