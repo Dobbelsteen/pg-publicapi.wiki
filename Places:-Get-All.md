@@ -17,7 +17,6 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
 ```
 [
     {
-        "id": 443,
         "url": "onao39p-rmqj3rq-nnnkk2f",
         "name": "My second API Place",
         "description": "My place description goes here.",
@@ -146,7 +145,6 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
         ]
     },
     {
-        "id": 441,
         "url": "xljh6of-nuntyhp-n3mde0p",
         "name": "My first API Place",
         "description": "My place description goes here.",
