@@ -1,3 +1,6 @@
+This is the complete structure for a place, excluding images.  
+Only 3 fields are required (name, geolat, geolng), and these are only required when creating a new Place.
+
 - `name` (required)
   - **Valid values:** Text string of maximum 45 characters
 - `geolat` (required)
