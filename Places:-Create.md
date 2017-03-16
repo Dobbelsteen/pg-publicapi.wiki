@@ -4,12 +4,10 @@ POST /publicapi/places
 
 ## Example
 
-#### Request
+#### JSON request
 ```
 POST https://place.guru/publicapi/places?key=YOUR_API_KEY
 ```
-
-#### JSON
 ```
 {
   "name": "My first API Place",
@@ -92,7 +90,7 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
 }
 ```
 
-#### Response
+#### JSON Response
 Note the `url` field, this is the identifier of a place. 
 ```
 {
