@@ -1,12 +1,12 @@
-This is the complete structure for a Place, excluding images.  
-Only 3 fields are required (name, geolat, geolng), and these are only required when creating a new Place.
+This is the complete structure for a List, excluding images.  
+Only 1 field is required (`name`), and is only required when creating a new List.
 
 - `name` (required)
   - **Valid values:** Text string of maximum 45 characters
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
-  - **Description:** Whether the place shows up in explore or not
+  - **Description:** Whether the List shows up in explore or not
   - **Valid values:** `true` or `false`
   - **Default:** `false`
 - `comments_enabled` (optional)
@@ -14,7 +14,7 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `mails_enabled` (optional)
-  - **Description:** Enable e-mail updates when there is activity in the place (new comments)
+  - **Description:** Enable e-mail updates when there is activity in the List (new comments)
   - **Valid values:** `true` or `false`
   - **Default:** `true`
 - `address` (optional)
@@ -167,10 +167,4 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
     ]
     ```
 - `custom_url` (optional)
-  - **Valid values:** Custom url object with a `url`
-    - **Example:**
-    ```
-    {
-      "url": "my_custom_url"
-    }
-    ```
+  - **Valid values:** String of 2-45 characters long, no spaces, only letters, numbers, _ and -
