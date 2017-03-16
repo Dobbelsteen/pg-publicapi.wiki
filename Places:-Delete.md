@@ -1,5 +1,3 @@
-## Delete Place
-
 ```
 DELETE /publicapi/places/{url}
 ```
