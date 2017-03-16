@@ -2,6 +2,8 @@
 GET /publicapi/places
 ```
 
+Returns a collection of all your Places.  
+
 ## Example
 
 #### JSON request
