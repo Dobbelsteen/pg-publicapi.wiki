@@ -29,7 +29,13 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
   - **Valid values:** E-mail address of maximum 255 characters
 - `videos` (optional)
   - **Valid values:** Array of urls for embedded videos
-    - **Example:** `[ "https://www.youtube.com/embed/zy41l5iYoBw" , "https://player.vimeo.com/video/192438480" ]`
+    - **Example:** 
+    ```
+    [ 
+      "https://www.youtube.com/embed/zy41l5iYoBw", 
+      "https://player.vimeo.com/video/192438480" 
+    ]
+    ```
 - `links` (optional)
   - **Valid values:** Array of link objects
     - **Example:**
@@ -155,7 +161,14 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
         - **Valid values:** Hour with format H:i, after `open`
 - `tags` (optional)
   - **Valid values:** Array of maximum 5 tags, each being maximum 25 characters long
-    - **Example:** `[ "tag" , "your" , "place" ]`
+    - **Example:**
+    ```
+    [ 
+      "tag", 
+      "your",
+      "place" 
+    ]
+    ```
 - `custom_url` (optional)
   - **Valid values:** String of 2-45 characters long, no spaces, only letters, numbers, _ and -
 - `custom_marker` (optional)
