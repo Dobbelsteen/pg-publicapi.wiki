@@ -1,4 +1,4 @@
-This is the complete structure for a place, excluding images.  
+This is the complete structure for a Place, excluding images.  
 Only 3 fields are required (name, geolat, geolng), and these are only required when creating a new Place.
 
 - `name` (required)
@@ -10,17 +10,17 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
+  - **Description:** Whether the place shows up in explore or not
   - **Valid values:** `true` or `false`
   - **Default:** `false`
-  - **Description:** Whether the place shows up in explore or not
 - `comments_enabled` (optional)
-  - **Valid values:** `true` or `false`
-  - **Default:** `true`
   - **Description:** Enable comments or not
-- `mails_enabled` (optional)
   - **Valid values:** `true` or `false`
   - **Default:** `true`
+- `mails_enabled` (optional)
   - **Description:** Enable e-mail updates when there is activity in the place (new comments)
+  - **Valid values:** `true` or `false`
+  - **Default:** `true`
 - `address` (optional)
   - **Valid values:** Text string of maximum 255 characters
 - `phone_number` (optional)
@@ -37,6 +37,7 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
     ]
     ```
 - `links` (optional)
+  - **Description:** These links can refer to your own website, or to any other social media platform you want to add
   - **Valid values:** Array of link objects
     - **Example:**
     ```
