@@ -1,4 +1,4 @@
-# General notes
+# Place.Guru public API documentation
 
 **ALL public api calls require the affix** `?key=YOUR_API_KEY`
 
