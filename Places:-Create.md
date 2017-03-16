@@ -174,7 +174,6 @@ Note the `url` field, this is the identifier of a place.
   "region": "Leningradskaya oblast'",
   "subregion": "Priozerskiy rayon",
   "city": "",
-  "id": 441,
   "custom_url": "my_custom_url",
   "tags": [
     "tag",
