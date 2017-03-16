@@ -112,7 +112,6 @@ GET https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
     "custom_url": "my_custom_url",
     "places": [
         {
-            "id": 439,
             "name": "testName",
             "url": "ycn1ly5-gpqwwrg-91yvi8a",
             "description": null,
@@ -124,7 +123,6 @@ GET https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
             "geolng": 123
         },
         {
-            "id": 456,
             "name": "My first API Place",
             "url": "q0ialsa-olpru23-wfcppax",
             "description": "My place description goes here.",
