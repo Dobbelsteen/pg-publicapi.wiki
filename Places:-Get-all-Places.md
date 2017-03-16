@@ -1,0 +1,3 @@
+```
+GET /publicapi/places
+```
