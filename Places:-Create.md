@@ -2,7 +2,7 @@
 POST /publicapi/places
 ```
 
-#### Full Example
+## Example JSON
 ```
 {
   "name": "My first API Place",
@@ -85,7 +85,7 @@ POST /publicapi/places
 }
 ```
 
-#### Response
+## Response
 ```
 {
   "url": "xljh6of-nuntyhp-n3mde0p",
