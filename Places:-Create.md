@@ -5,13 +5,9 @@ POST /publicapi/places
 ## Example
 
 #### JSON request
-```
-POST https://place.guru/publicapi/places?key=YOUR_API_KEY
-```
 
-    {
-      "test": "les"
-    }
+> POST https://place.guru/publicapi/places?key=YOUR_API_KEY
+
 
 ```json
 {
