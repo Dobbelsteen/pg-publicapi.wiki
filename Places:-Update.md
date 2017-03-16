@@ -3,10 +3,10 @@ PUT /publicapi/places/{url}
 ```
 
 #### URL parameters
-- `url` The identifying url of a place
+- `url` The identifying url of a Place
 
 #### Note
-Updating a place uses the same structure as the one used for creating a place.  
+Updating a place uses the same structure as the one used for creating a Place.  
 If you want to empty a field, just add the key of the field, and an empty string/array after.
 
 Fields that are not specified, won't be changed.
