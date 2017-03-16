@@ -110,15 +110,12 @@ GET https://place.guru/publicapi/places/onao39p-rmqj3rq-nnnkk2f?key=YOUR_API_KEY
     ],
     "tags": [
         {
-            "id": 103,
             "name": "tag"
         },
         {
-            "id": 104,
             "name": "your"
         },
         {
-            "id": 105,
             "name": "place"
         }
     ],
