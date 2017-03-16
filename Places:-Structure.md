@@ -90,7 +90,7 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
     - `end` (optional)
       - **Valid values:** Date with format d-m-Y
     - `note` (optional)
-      - *Valid values:** Text string of maximum 1023 characters
+      - **Valid values:** Text string of maximum 1023 characters
 - `opening_hours` (optional)
   - **Valid values:** Array of opening_hour objects  
     - **Example:**
