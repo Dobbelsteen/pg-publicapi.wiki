@@ -87,9 +87,7 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
     }
   ],
   "tags": [ "tag", "your", "place" ],
-  "custom_url": {
-    "url": "my_custom_url"
-  },
+  "custom_url": "my_custom_url",
   "custom_marker": 32
 }
 ```
@@ -179,9 +177,7 @@ Note the `url` field, this is the identifier of a place.
   "subregion": "Priozerskiy rayon",
   "city": "",
   "id": 441,
-  "custom_url": {
-    "url": "my_custom_url"
-  },
+  "custom_url": "my_custom_url",
   "tags": [
     "tag",
     "your",
