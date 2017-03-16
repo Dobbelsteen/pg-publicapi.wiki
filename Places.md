@@ -28,8 +28,7 @@
   - **Valid values:** E-mail address of maximum 255 characters
 - `videos` (optional)
   - **Valid values:** Array of urls for embedded videos
-    - **Example:** `[ "link_1" , "link_2" ]`
-    **TODO:** What kind of URLs will we allow, parse them in backend or not, ..., example links?
+    - **Example:** `[ "https://www.youtube.com/embed/zy41l5iYoBw" , "https://player.vimeo.com/video/192438480" ]`
 - `links` (optional)
   - **Valid values:** Array of link objects
     - **Example:**
@@ -56,8 +55,7 @@
     [
       {
         "name": "Your name",
-        "title": "Your company title",
-        "url": "azerty12"
+        "title": "Your company title"
       },
       {
         "name": "Your CTO's name",
@@ -69,8 +67,6 @@
       - **Valid values:** Text string of maximum 120 characters  
     - `title` (optional)
       - **Valid values:** Text string of maximum 255 characters
-    - `url` (optional)
-      - **Valid values:** THINK ABOUT WORKING HERE, maybe rename field
 - `availability` (optional)
   - **Valid values:** Array of availiability objects
     - **Example:**
@@ -84,7 +80,7 @@
       {
         "start" : "28-02-2017",
         "end": "14-03-2017",
-        "note" : "We're on skibreak"
+        "note" : "We're on ski break"
       }
     ]
     ```
