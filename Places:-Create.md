@@ -39,8 +39,7 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
   "personas": [
     {
       "name": "Your name",
-      "title": "Your company title",
-      "url": "azerty12"
+      "title": "Your company title"
     },
     {
       "name": "Your CTO's name",
@@ -114,8 +113,7 @@ Note the `url` field, this is the identifier of a place.
   "personas": [
     {
       "name": "Your name",
-      "title": "Your company title",
-      "url": "azerty12"
+      "title": "Your company title"
     },
     {
       "name": "Your CTO's name",
