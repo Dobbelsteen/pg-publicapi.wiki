@@ -1,3 +1,5 @@
+## [Home](https://github.com/Dobbelsteen/pg-publicapi/wiki/Place.Guru-public-API-documentation)
+
 ## Places
 * [Structure](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Structure)
 * [Create](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Create)
