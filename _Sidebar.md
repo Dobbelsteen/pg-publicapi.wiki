@@ -1,1 +1,0 @@
-**Base url:** https://place.guru/publicapi/
