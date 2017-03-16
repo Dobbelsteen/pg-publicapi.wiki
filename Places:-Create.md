@@ -1,10 +1,12 @@
-> `POST /publicapi/places`
+```
+POST /publicapi/places
+```
 
 ## Example
 
 #### JSON request
 
-> `POST https://place.guru/publicapi/places?key=YOUR_API_KEY`
+> POST https://place.guru/publicapi/places?key=YOUR_API_KEY
 
 
 ```json
