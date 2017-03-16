@@ -108,7 +108,14 @@ GET https://place.guru/publicapi/places?key=YOUR_API_KEY
                 "note": "We're on ski break"
             }
         ],
-        "images": [],
+        "images": [
+            {
+                "id": 214,
+                "name": "CDryF4xjVDqgIAkOHqWZ",
+                "mime": "image/jpeg",
+                "path": "CDryF4xjVDqgIAkOHqWZ.jpeg"
+            }
+        ],
         "tags": [
             {
                 "id": 103,
