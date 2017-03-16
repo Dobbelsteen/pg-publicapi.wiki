@@ -12,7 +12,7 @@ POST https://place.guru/publicapi/lists?key=YOUR_API_KEY
 
 ```JSON
 {
-  "name": "My first API Place",
+  "name": "My first API List",
   "description": "My List description goes here.",
   "published": true,
   "comments_enabled": true,
