@@ -6,10 +6,11 @@ POST /publicapi/places
 
 #### JSON request
 
-> POST https://place.guru/publicapi/places?key=YOUR_API_KEY
+```
+POST https://place.guru/publicapi/places?key=YOUR_API_KEY
+```
 
-
-```json
+```javascript
 {
   "name": "My first API Place",
   "geolat": "60.543232",
