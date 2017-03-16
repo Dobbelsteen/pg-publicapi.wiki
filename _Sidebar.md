@@ -5,3 +5,13 @@
 * [Get](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Get)
 * [Update](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Update)
 * [Delete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Delete)
+* [Undelete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Undelete)
+
+# Lists
+* [Structure](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Structure)
+* [Create](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Create)
+* [Get All](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Get-All)
+* [Get](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Get)
+* [Update](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Update)
+* [Delete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Delete)
+* [Undelete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Undelete)
