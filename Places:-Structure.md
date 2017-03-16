@@ -128,7 +128,7 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
         ]
       },
       {
-        "note": "Callcenter opening hours"
+        "note": "Callcenter opening hours",
         "hours": [
           {
             "day":"1",
