@@ -171,10 +171,11 @@ Only 3 fields are required (name, geolat, geolng), and these are only required w
     ```
 - `custom_url` (optional)
   - **Valid values:** Custom url object with a `url`
-  - **Example:**
-  ```
-  {
-    "url": "my_custom_url"
-  }
+    - **Example:**
+    ```
+    {
+      "url": "my_custom_url"
+    }
+    ```
 - `custom_marker` (optional)
   - **Valid values:** Id of the custom marker you want to add
