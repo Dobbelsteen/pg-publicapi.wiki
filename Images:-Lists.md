@@ -10,7 +10,16 @@ POST /publicapi/lists/{url}/images
 - `image` (required)
   - **Valid values:** FILE with extension jpg, jpeg, png or gif
 
-#### Response
+#### JSON Response
+
+```
+{
+    "name": "MnKFKJ9hlbqIbR9PN0HH",
+    "path": "MnKFKJ9hlbqIbR9PN0HH.png",
+    "mime": "image/png",
+    "id": 218
+}
+```
 
 **Note:** The returned `id`, is the identifier of the image.  
 This identifier is used when you want to remove the image from this List.  
@@ -28,14 +37,6 @@ You can view images by going to the url
     - `original`
 - `path` refers to the path attribute returned by the image
 
-```
-{
-    "name": "MnKFKJ9hlbqIbR9PN0HH",
-    "path": "MnKFKJ9hlbqIbR9PN0HH.png",
-    "mime": "image/png",
-    "id": 218
-}
-```
 
 ## Remove image from List
 ```
