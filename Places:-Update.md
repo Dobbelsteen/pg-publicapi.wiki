@@ -67,6 +67,7 @@ So, if you already had 1 persona for example, if you want to add a 2nd, you have
 * We want to remove all `videos`
 * We want to change the `email` to "contact@company.com"
 * We want to remove the `address`
+* We want to attach a `custom_marker`
 
 #### JSON Request
 
@@ -95,7 +96,9 @@ PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
   // New e-mail address
   "email": "contact@company.com",
   // Empty address string to remove the address
-  "address": ""
+  "address": "",
+  // Attach Custom Marker with id 45
+  "custom_marker": 45
 }
 ```
 
@@ -132,6 +135,15 @@ PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
     }
   ],
   "tags": [ "tag", "your", "place", "awesome" ],
-  "custom_url": "my_custom_url"
+  "custom_url": "my_custom_url",
+  "custom_marker": {
+    "id": 45,
+    "name": "Deliver-Food",
+    "path": "/assets/stickers/Food%20and%20drinks/Deliver-Food.png",
+    "category": "Food and drinks",
+    "size_x": 45,
+    "size_y": 45,
+    "color": null
+  }
 }
 ```
