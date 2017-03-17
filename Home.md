@@ -2,6 +2,17 @@
 
 **ALL public api calls require the affix** `?key=YOUR_API_KEY`
 
-**POST** and **PUT** requests can either be made with **form data** or **JSON-objects**
+**POST** and **PUT** requests can either be made with **form data** or **JSON-objects**  
+
+
+## Request Headers
+
+Request headers are usually
+```
+Content-Type: application/json
+```
+
+The exceptions are the API endpoints where you upload images.  
+
 
 Refer to the menu on the right for detailed information about all API endpoints.
