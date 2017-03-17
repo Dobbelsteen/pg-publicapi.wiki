@@ -34,7 +34,7 @@ GET https://place.guru/publicapi/lists/snpxdnn-9wycamd-togvroq?key=YOUR_API_KEY
     "published": true,
     "address": "SomeRoad 13, SomeCity",
     "phone_number": "123-45678-90",
-    "email": "you@company.come",
+    "email": "you@company.com",
     "view_counter": 0,
     "comments_enabled": true,
     "comment_counter": 0,
