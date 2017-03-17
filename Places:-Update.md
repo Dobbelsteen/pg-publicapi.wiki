@@ -84,6 +84,7 @@ PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
     "place",
     "awesome"
   ],
+
   // New array of personas which we want too see
   "personas": [
     {
@@ -91,12 +92,16 @@ PUT https://place.guru/publicapi/places/xljh6of-nuntyhp-n3mde0p?key=YOUR_API_KEY
       "title": "Your company title"
     }
   ],
+
   // Empty array to remove the videos
   "videos": [],
+
   // New e-mail address
   "email": "contact@company.com",
+
   // Empty address string to remove the address
   "address": "",
+
   // Attach Custom Marker with id 45
   "custom_marker": 45
 }
