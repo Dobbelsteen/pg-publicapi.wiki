@@ -7,6 +7,8 @@ Only 3 fields are required (`name`, `geolat`, `geolng`), and these are only requ
   - **Valid values:** Latitude between -90 and 90
 - `geolng` (required)
   - **Valid values:** Longitude between -180 and 180
+- `list_url` (optional)
+  - **Valid values:** `url` identifier of the List you want to immediately attach this Place to upon creation/update
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
