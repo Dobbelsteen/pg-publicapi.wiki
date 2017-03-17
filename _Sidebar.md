@@ -17,10 +17,11 @@
 * [Update](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Update)
 * [Delete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Delete)
 * [Restore](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Restore)
+* [Add/remove Places/Lists from List](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Manage)
 
 ## Images
-* [Add/remove to Place](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Places)
-* [Add/remove to List](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Lists)
+* [Add/remove from Place](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Places)
+* [Add/remove from List](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Lists)
 
 ## Custom Markers
 * [Get All](https://github.com/Dobbelsteen/pg-publicapi/wiki/Custom-Markers:-Get-All)
