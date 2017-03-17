@@ -40,5 +40,14 @@ GET https://place.guru/publicapi/custommarkers?key=YOUR_API_KEY
         "color": null
     },
     ...
+    {
+        "id": 352,
+        "name": "giphy",
+        "path": "/uploads/fV6fsBaW0mAM25PctzXS.gif",
+        "category": "Custom",
+        "size_x": 363,
+        "size_y": 360,
+        "color": null
+    }
 ]
 ```
