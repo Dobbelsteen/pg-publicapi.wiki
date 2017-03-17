@@ -20,3 +20,8 @@ POST /publicapi/custommarkers
     "id": 356
 }
 ```
+
+## Attaching a Custom Marker to a Place
+
+Please refer to the [updating a place](https://github.com/Dobbelsteen/pg-publicapi/wiki/Places:-Update) page.  
+To attach a Custom Marker to a Place, simply add the `custom_marker` field to your request, with the `id` of the marker you want to attach.
