@@ -17,3 +17,7 @@
 * [Update](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Update)
 * [Delete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Delete)
 * [Restore](https://github.com/Dobbelsteen/pg-publicapi/wiki/Lists:-Restore)
+
+## Images
+* [Add/remove to Place](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Places)
+* [Add/remove to List](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Lists)
