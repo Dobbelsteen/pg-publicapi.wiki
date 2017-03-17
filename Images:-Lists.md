@@ -8,7 +8,7 @@ POST /publicapi/lists/{url}/images
 
 #### Arguments
 - `image` (required)
-  - **Valid values:** FILE
+  - **Valid values:** FILE with extension jpg, jpeg, png or gif
 
 #### Response
 
