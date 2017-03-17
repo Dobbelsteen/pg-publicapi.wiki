@@ -12,7 +12,7 @@ Request headers are usually
 Content-Type: application/json
 ```
 
-The exceptions are the API endpoints where you upload images.  
+The exceptions are the API endpoints where you upload Images or Custom Markers.  
 
 
 Refer to the menu on the right for detailed information about all API endpoints.
