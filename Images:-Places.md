@@ -8,9 +8,9 @@ POST /publicapi/places/{url}/images
 
 #### Arguments
 - `image` (required)
-  - **Valid values:** FILE
+  - **Valid values:** FILE with extension jpg, jpeg, png or gif
 
-#### Response
+#### JSON Response
 
 **Note:** The returned `id`, is the identifier of the image.  
 This identifier is used when you want to remove the image from this Place
@@ -33,7 +33,7 @@ DELETE /publicapi/places/{url}/images/{id}
 - `url` The identifying url of a place
 - `id` The id of the image you want to remove
 
-#### Response
+#### JSON Response
 
 {
     "code": 200,
