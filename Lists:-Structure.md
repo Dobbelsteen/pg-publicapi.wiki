@@ -3,6 +3,8 @@ Only 1 field is required (`name`), and is only required when creating a new List
 
 - `name` (required)
   - **Valid values:** Text string of maximum 45 characters
+- `list_url` (optional)
+  - **Valid values:** `url` identifier of the List you want to immediately attach this List to upon creation/update
 - `description` (optional)
   - **Valid values:** Text string of maximum 65554 characters, supports **markdown** format
 - `published` (optional)
