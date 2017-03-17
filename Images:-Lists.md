@@ -13,7 +13,20 @@ POST /publicapi/lists/{url}/images
 #### Response
 
 **Note:** The returned `id`, is the identifier of the image.  
-This identifier is used when you want to remove the image from this List
+This identifier is used when you want to remove the image from this List.  
+The path is the filename of the image on our own server.  
+You can view images by going to the url  
+`https://place.guru/imagecache/{size}/{path}`
+
+- `size` refers to the imagesize, valid options are: (sizes in pixels) 
+    - `thumbnail` (max 120 x 90)
+    - `extrasmall` (max 240 x 200)
+    - `small` (max 480 x 320)
+    - `medium` (max 640 x 480)
+    - `large` (max 960 x 760)
+    - `extralarge` (max 1200 x 980)
+    - `original`
+- `path` refers to the path attribute returned by the image
 
 ```
 {
