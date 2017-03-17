@@ -35,7 +35,9 @@ DELETE /publicapi/places/{url}/images/{id}
 
 #### JSON Response
 
+```
 {
     "code": 200,
     "message": "Image successfully deleted"
 }
+```
