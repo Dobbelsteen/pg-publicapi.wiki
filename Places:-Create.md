@@ -21,7 +21,7 @@ POST https://place.guru/publicapi/places?key=YOUR_API_KEY
   "mails_enabled": false,
   "address": "SomeRoad 13, SomeCity",
   "phone_number": "123-45678-90",
-  "email": "you@company.come",
+  "email": "you@company.com",
   "videos": [
     "https://www.youtube.com/embed/zy41l5iYoBw",
     "https://player.vimeo.com/video/192438480"
@@ -105,7 +105,7 @@ Note the `url` field, this is the identifier of a place.
   "description": "My place description goes here.",
   "address": "SomeRoad 13, SomeCity",
   "phone_number": "123-45678-90",
-  "email": "you@company.come",
+  "email": "you@company.com",
   "videos": [
     "https://www.youtube.com/embed/zy41l5iYoBw",
     "https://player.vimeo.com/video/192438480"
