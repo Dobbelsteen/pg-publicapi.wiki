@@ -21,3 +21,8 @@
 ## Images
 * [Add/remove to Place](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Places)
 * [Add/remove to List](https://github.com/Dobbelsteen/pg-publicapi/wiki/Images:-Lists)
+
+## Custom Markers
+* [Get All](https://github.com/Dobbelsteen/pg-publicapi/wiki/Custom-Markers:-Get-All)
+* [Upload](https://github.com/Dobbelsteen/pg-publicapi/wiki/Custom-Markers:-Upload)
+* [Delete](https://github.com/Dobbelsteen/pg-publicapi/wiki/Custom-Markers:-Delete)
