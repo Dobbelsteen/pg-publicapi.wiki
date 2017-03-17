@@ -24,7 +24,7 @@ This identifier is used when you want to remove the image from this List
 }
 ```
 
-## Remove image from Place
+## Remove image from List
 ```
 DELETE /publicapi/lists/{url}/images/{id}
 ```
