@@ -1,6 +1,8 @@
 This is the complete structure for a List, excluding images.  
 Only 1 field is required (`name`), and is only required when creating a new List.
 
+This is basically the *model* used when creating or updating Lists.
+
 - `name` (required)
   - **Valid values:** Text string of maximum 45 characters
 - `list_url` (optional)
