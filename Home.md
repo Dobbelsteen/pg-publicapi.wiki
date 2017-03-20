@@ -16,3 +16,23 @@ The exceptions are the API endpoints where you upload Images or Custom Markers.
 
 
 Refer to the menu on the right for detailed information about all API endpoints.
+
+
+
+## Possible error messages
+
+When you're unauthorised or your API key is invalid, you get a 401 response message.
+```
+{
+    "message": "Valid api key required",
+    "code": "401"
+}
+```
+
+When you want to update, get a certain Place/List and it's not found, you get a 404.
+```
+{
+    "message": "Item not found",
+    "code": "404"
+}
+```
