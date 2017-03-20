@@ -7,7 +7,7 @@ GET /publicapi/lists/{url}
 
 Returns a single list by its `url`.
 
-In addition to its own properties, there are 2 extra arrays:
+In addition to the List's own properties, there are 2 extra arrays:
 
 * `places`  
 This array contains all the Places that belong to this List
